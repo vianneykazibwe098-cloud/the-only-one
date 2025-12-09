@@ -1,0 +1,52 @@
+.patient-dashboard-container {
+  padding-top: 80px;
+  text-align: center;
+}
+
+.patient-dashboard-section {
+  padding: 2rem 5%;
+  min-height: calc(100vh - 200px);
+}
+
+.patient-dashboard-actions {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.patient-logout-btn {
+  padding: 1rem 2rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-light);
+  color: var(--color-text-base);
+  cursor: pointer;
+  border-radius: var(--border-radius-sm);
+  font-weight: 600;
+}
+
+.appointments-list-container {
+  margin-top: 3rem;
+  text-align: left;
+  max-width: 800px;
+  margin: 3rem auto;
+}
+
+.appointment-card {
+  background: var(--color-bg-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.cancel-appointment-btn {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background-color: var(--color-danger);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

@@ -1,0 +1,284 @@
+/* ==========================================================================
+   Design Tokens - Centralized variables for a consistent look and feel.
+   ========================================================================== */
+:root {
+  /* Colors */
+  --color-primary: #0d6efd;
+  --color-primary-dark: #0b5ed7;
+  --color-success: #198754;
+  --color-success-dark: #157347;
+  --color-success-light: #e6ffe6;
+  --color-danger: #dc3545;
+  --color-accent: #4a90e2;
+
+  --color-text-dark: #212529;
+  --color-text-base: #333;
+  --color-text-muted: #6c757d;
+  --color-text-subtle: #555;
+
+  --color-bg-light: #f8f9fa;
+  --color-bg-white: #ffffff;
+  --color-bg-dark: #2c3e50;
+  --color-bg-footer-text: #ecf0f1;
+  --color-bg-footer-link: #bdc3c7;
+
+  --color-border: #ddd;
+  --color-border-light: #eee;
+
+  /* Sizing & Spacing */
+  --border-radius-sm: 5px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 10px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --shadow-accent: 0 8px 16px rgba(74, 144, 226, 0.2);
+}
+
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--color-bg-light);
+    color: var(--color-text-dark);
+}
+
+.homepage-container {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Header */
+.homepage-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: var(--color-bg-white);
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text-dark);
+}
+
+.logo svg {
+    margin-right: 10px;
+}
+
+.navigation a {
+    margin: 0 1.5rem;
+    text-decoration: none;
+    color: var(--color-text-muted);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: var(--color-primary);
+}
+
+.header-login-btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    background-color: var(--color-primary);
+    color: white;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.header-login-btn:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 5%;
+    background: linear-gradient(to right, #eef2f3, #f8f9fa);
+    min-height: 80vh;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: var(--color-text-dark);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: var(--color-text-muted);
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: var(--color-primary);
+    color: white;
+    text-decoration: none;
+    border-radius: var(--border-radius-sm);
+    font-weight: 600;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--color-primary-dark);
+    transform: translateY(-3px);
+}
+
+.hero-image img {
+    max-width: 500px;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-xl);
+}
+
+/* About Us Section */
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 4rem 5%;
+    background-color: var(--color-bg-white);
+}
+
+.about-image img {
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.about-content {
+    max-width: 50%;
+}
+
+.about-content h2 {
+    font-size: 2.5rem;
+    color: var(--color-text-dark);
+    margin-bottom: 1rem;
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--color-text-muted);
+}
+
+/* Appointment Section */
+.appointment-section {
+    padding: 4rem 5%;
+    background-color: var(--color-bg-light);
+    text-align: center;
+}
+
+.appointment-section h2 {
+    font-size: 2.5rem; /* This color is unique, leaving as is or could be a secondary text color */
+    color: var(--color-bg-dark);
+    margin-bottom: 2rem;
+}
+
+.appointment-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.appointment-form input,
+.appointment-form textarea {
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-sm);
+    font-size: 1rem;
+}
+
+.submit-appointment-btn {
+    padding: 1rem;
+    border: none;
+    background-color: var(--color-success);
+    color: white;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.submit-appointment-btn:hover {
+    background-color: var(--color-success-dark);
+}
+
+/* Footer */
+.homepage-footer {
+    background-color: var(--color-bg-dark);
+    color: var(--color-bg-footer-text);
+    padding: 3rem 5%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.footer-logo, .footer-links, .footer-contact {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-logo span {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.footer-logo p {
+    font-size: 0.9rem;
+    color: var(--color-bg-footer-link);
+}
+
+.footer-links h4, .footer-contact h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--color-bg-white);
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: var(--color-bg-footer-link);
+    line-height: 2;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: var(--color-primary);
+}
+
+.footer-contact p {
+    color: var(--color-bg-footer-link);
+    line-height: 1.8;
+}

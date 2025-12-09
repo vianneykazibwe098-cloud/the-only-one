@@ -1,0 +1,133 @@
+.doctor-page-container {
+  padding-top: 80px;
+  text-align: center;
+}
+
+.doctor-selection-section {
+  padding: 2rem 5%;
+  min-height: calc(100vh - 200px);
+}
+
+.doctor-selection-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-text-base);
+}
+
+.doctor-selection-section p {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+}
+
+.doctors-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.doctor-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  padding: 1.5rem;
+  width: 250px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: var(--color-bg-white);
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.doctor-card.selected {
+  border: 2px solid var(--color-accent);
+  box-shadow: var(--shadow-accent);
+}
+
+.doctor-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.doctor-card h3 {
+  margin: 0.5rem 0;
+  color: var(--color-text-base);
+}
+
+.doctor-card p {
+  color: var(--color-text-subtle);
+  font-size: 0.9rem;
+}
+
+.availability-section {
+  margin-top: 3rem;
+  border-top: 1px solid var(--color-border-light);
+  padding-top: 2rem;
+}
+
+.availability-days {
+  font-style: italic;
+  color: #000000;
+  font-weight: 600;
+}
+
+.date-selector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.date-selector input {
+  padding: 0.5rem;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+.slots-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.slot-button {
+  padding: 0.7rem 1.2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  background-color: var(--color-bg-light);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.slot-button.selected {
+  border: 2px solid var(--color-success);
+  background-color: var(--color-success-light);
+}
+
+.info-message {
+  color: #000000;
+  font-weight: 600;
+}
+
+.back-button {
+  margin-top: 40px;
+  background: none;
+  border: 1px solid var(--color-border);
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: var(--border-radius-sm);
+  font-weight: 600;
+}
